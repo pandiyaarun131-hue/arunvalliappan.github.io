@@ -45,7 +45,7 @@ header nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:16
 <main>
 <div class="intro">
   <div>
-    <p>Hi, I'm Arun. I'm doing my Master of Professional Engineering (Biomedical) at the University of Western Australia, finishing in 2027. Before moving to Perth I studied Medical Electronics at Sengunthar College of Engineering in Tamil Nadu, and worked for a year at Krea Healthcare in Chennai.</p>
+    <p>Hi, I'm Arun. I'm doing my Master of Professional Engineering (Biomedical) at the University of Western Australia, finishing in May 2027. Before moving to Perth I studied Medical Electronics at Sengunthar College of Engineering in Tamil Nadu, and worked for a year at Krea Healthcare in Chennai.</p>
     <p>At the moment I work at St John of God Subiaco Hospital in two roles. As a biomedical engineering intern I test, maintain and troubleshoot the equipment used on the wards, and as a theatre orderly I help move and position patients in the operating suite. Seeing the same devices from the workshop bench and from beside the patient has taught me a lot about what clinicians actually need from them.</p>
     <p>I also like building things. My projects are mostly sensors and software for hospitals, quite a few of them for newborns. I'm looking for graduate roles in biomedical engineering or medical devices.</p>
   </div>
@@ -120,23 +120,28 @@ h2+.job{border-top:0;padding-top:0}
     <figure><img src="img/halo4.jpg" alt="One-page analysis report with verdict and annotated X-ray" width="700" height="897" loading="lazy"><figcaption>The PDF report it generates.</figcaption></figure>
   </div>
   <p>On our held-out test set it caught 21 of the 22 loose implants (accuracy 0.976). That test set was small and came from one public dataset, though, so we treated it as a feasibility result. A lot of the project was about what happens after the model: we worked out a Class II FDA 510(k) pathway, a staged reader study, and a risk analysis under ISO 14971, with the software planned around IEC 62304. We presented HALO at Royal Perth Hospital.</p>
+  <figure><img src="img/halo-team.jpg" alt="Five team members standing together in front of framed prints" width="1100" height="825" loading="lazy"><figcaption>The HALO team. I'm in the middle.</figcaption></figure>
 </section>
 
 <section class="proj" id="neonatal">
   <h3>TINE-DOI: a tiny device for observing infants</h3>
   <span class="when">Smart India Hackathon 2022, hardware edition · runner-up · GE Healthcare problem statement · team of six</span>
   <p>The problem statement pointed out that the monitoring cables on a NICU baby can weigh more than the baby. We built a small pod that sits on the chest and measures ECG (with an ECG amplifier module), SpO₂ (IR sensor) and temperature (thermistor). An Arduino Uno sends the readings over Bluetooth to a phone app, which reads out a warning using text-to-speech if something is abnormal.</p>
-  <p>It ran on a 3.7 V 1000 mAh Li-ion cell (about 15 g) and fit in roughly 8 × 5 × 2.5 cm. After the hackathon our team filed a design registration application, and Medingers Healthcare Solutions in Erode gave us a letter supporting the idea. We finished as runner-up in the final.</p>
+  <p>It ran on a 3.7 V 1000 mAh Li-ion cell (about 15 g) and fit in roughly 8 × 5 × 2.5 cm. After the hackathon our team filed a design registration application, and Medingers Healthcare Solutions in Erode gave us a letter supporting the idea. We finished as runner-up in the grand finale, held at B.S. Abdur Rahman Crescent Institute in Chennai in August 2022.</p>
   <div class="pair">
     <figure><img src="img/sih-pod.jpg" alt="Taped black prototype enclosure on ECG electrodes" width="1100" height="619" loading="lazy"><figcaption>The prototype. Not pretty, but it worked on the day.</figcaption></figure>
     <figure><img src="img/sih-circuit.jpg" alt="Wiring diagram of sensors and Bluetooth to an Arduino Uno" width="1100" height="458" loading="lazy"><figcaption>Wiring diagram I drew for the presentation.</figcaption></figure>
+  </div>
+  <div class="pair" style="margin-top:14px">
+    <figure><img src="img/sih22-frame.jpg" alt="Six team members in red shirts behind a Smart India Hackathon 2022 photo frame" width="600" height="1067" loading="lazy"><figcaption>Our team at the SIH 2022 grand finale.</figcaption></figure>
+    <figure><img src="img/sih22-stage.jpg" alt="Team on stage receiving a certificate at the SIH hardware edition grand finale" width="597" height="588" loading="lazy"><figcaption>Receiving the runner-up certificate on stage.</figcaption></figure>
   </div>
 </section>
 
 <section class="proj" id="classroom">
   <h3>Smart classroom monitoring for the Government of Sikkim</h3>
   <span class="when">Smart India Hackathon 2020, hardware edition · winner</span>
-  <p>The problem statement came from the Government of Sikkim, which wanted a better way to keep track of what was happening in its school classrooms. The idea of doing it with the CCTV cameras schools already had was mine, and our team built the concept around it and won the hardware edition.</p>
+  <p>The problem statement came from the Government of Sikkim, which wanted a better way to keep track of what was happening in its school classrooms. The idea of doing it with the CCTV cameras schools already had was mine, and our team built the concept around it and won the hardware edition. Our team was called Adventurous Aspires, and the grand finale ran from 21 to 23 December 2020.</p>
   <p>Our solution used the classroom cameras for a few things at once:</p>
   <ul>
     <li>attendance taken automatically with face recognition, so teachers don't spend the start of every class on roll call</li>
@@ -145,6 +150,7 @@ h2+.job{border-top:0;padding-top:0}
     <li>a record of the data over time, so the school could look at attendance, engagement and how classes were running</li>
   </ul>
   <p>Looking back, it was where I first got interested in building systems that take in a lot of sensor data and turn it into something a person can act on, which is pretty much what my later projects ended up being about too.</p>
+  <figure><img src="img/sih20-cert.jpg" alt="Smart India Hackathon 2020 hardware edition winner certificate awarded to V Arun Pandiya of team Adventurous Aspires" width="1100" height="778" loading="lazy"><figcaption>My winner's certificate.</figcaption></figure>
 </section>
 
 <h2 id="education">Education</h2>
@@ -155,11 +161,16 @@ h2+.job{border-top:0;padding-top:0}
 
 <h2 id="awards">Awards</h2>
 <ul>
-<li>Anna University gold medal, Bachelor of Engineering (CGPA 9.02)</li>
+<li>Anna University gold medal for first rank in B.E. Medical Electronics across Anna University's affiliated colleges (CGPA 9.02), presented at the 44th convocation in July 2024</li>
 <li>Winner, Smart India Hackathon 2020, hardware edition</li>
 <li>Runner-up, Smart India Hackathon 2022, hardware edition</li>
 <li>Presented HALO at Royal Perth Hospital, 2026</li>
 </ul>
+<div class="pair">
+  <figure><img src="img/medal.jpg" alt="Gold medal engraved Anna University Chennai, B.E. Medical Elect., Arun Pandiya V, First Rank, Affiliated Colleges" width="700" height="700" loading="lazy"><figcaption>The medal.</figcaption></figure>
+  <figure><img src="img/convocation-screen.jpg" alt="Big screen at the convocation showing the medal being presented" width="900" height="506" loading="lazy"><figcaption>On the big screen at the convocation hall.</figcaption></figure>
+</div>
+<figure><img src="img/convocation.jpg" alt="Receiving the gold medal certificate on stage at Anna University's 44th convocation" width="1200" height="800" loading="lazy"><figcaption>Receiving the gold medal at Anna University's 44th convocation, July 2024.</figcaption></figure>
 
 <h2 id="skills">Skills</h2>
 <p><b>Biomedical engineering:</b> preventive maintenance, functional and electrical safety testing, fault-finding, equipment installation, service records, working out clinical needs with staff</p>
@@ -176,7 +187,6 @@ h2+.job{border-top:0;padding-top:0}
 
 <h2 id="contact">Contact</h2>
 <p>Email: <a href="mailto:pandiyaarun131@gmail.com">pandiyaarun131@gmail.com</a><br>Phone: <a href="tel:+61415131797">0415 131 797</a><br>LinkedIn: <a href="https://www.linkedin.com/in/arun-pandiya-valliappan-727a7b219">linkedin.com/in/arun-pandiya-valliappan-727a7b219</a><br>Based in Perth, Western Australia</p>
-<p>Happy to share my thesis report or talk through any of these projects in more detail.</p>
 </main>
 
 <footer style="padding:40px 20px 50px"><small>Last updated December 2026</small></footer>
